@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">LumaCam</string>
+
+    <!-- Camera Permissions -->
+    <string name="permission_title">Camera Access Needed</string>
+    <string name="permission_rationale">LumaCam needs access to your camera so you can frame shots, preview real-time filters, and capture photos.</string>
+    <string name="permission_denied_permanently">Camera permission was denied. Enable camera access in system settings to start shooting.</string>
+    <string name="action_grant_camera">Enable Camera</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_import_without_camera">Edit Existing Photo</string>
+
+    <!-- Camera Controls & HUD -->
+    <string name="cd_flash_mode">Flash mode</string>
+    <string name="cd_grid_toggle">Toggle composition grid</string>
+    <string name="cd_aspect_ratio">Switch aspect ratio</string>
+    <string name="cd_switch_camera">Switch front or rear camera</string>
+    <string name="cd_capture_photo">Capture photo</string>
+    <string name="cd_open_gallery">Open captured photos</string>
+    <string name="cd_toggle_filters">Toggle filter tray</string>
+    <string name="flash_off">Off</string>
+    <string name="flash_on">On</string>
+    <string name="flash_auto">Auto</string>
+    <string name="camera_error_unavailable">No camera available on this device. You can still import and filter photos from your library.</string>
+    <string name="photo_saved_toast">Saved to Photos (%1$s)</string>
+    <string name="action_edit_last">Edit</string>
+    <string name="filter_intensity_label">Intensity</string>
+
+    <!-- Filter Names -->
+    <string name="filter_original">Original</string>
+    <string name="filter_vivid">Vivid</string>
+    <string name="filter_warm">Golden</string>
+    <string name="filter_cool">Arctic</string>
+    <string name="filter_noir">Noir</string>
+    <string name="filter_vintage">Kodak</string>
+    <string name="filter_fade">Matte</string>
+    <string name="filter_sepia">Sepia</string>
+    <string name="filter_emerald">Cine</string>
+
+    <!-- Gallery & Photo Editor -->
+    <string name="gallery_title">Captures</string>
+    <string name="gallery_empty_title">Your Darkroom is Empty</string>
+    <string name="gallery_empty_subtitle">Capture a shot with the shutter button or pick a photo from your device to apply filters.</string>
+    <string name="action_back_to_camera">Back to Camera</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share_photo">Share photo</string>
+    <string name="cd_delete_photo">Delete photo</string>
+    <string name="editor_title">Filter Studio</string>
+    <string name="action_save_copy">Save Copy</string>
+    <string name="action_compare_original">Hold to Compare</string>
+    <string name="comparing_original_badge">Original</string>
+    <string name="adjustment_brightness">Brightness</string>
+    <string name="adjustment_contrast">Contrast</string>
+    <string name="editor_saved_message">Filtered photo saved to Gallery</string>
+    <string name="editor_error_load">Could not load this image.</string>
+    <string name="delete_confirm_title">Delete Photo?</string>
+    <string name="delete_confirm_message">This removes the photo from LumaCam captures.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

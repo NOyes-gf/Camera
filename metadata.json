@@ -1,0 +1,6 @@
+{
+  "name": "LumaCam",
+  "description": "A sleek camera app to capture photos with live and post-capture color filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
